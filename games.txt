@@ -1,0 +1,9 @@
+# Cowboys game days for the date plate
+# One date per line: YYYY-MM-DD. Anything after the date is a note.
+# Lines starting with # are ignored.
+# The plate only reads this file when the ESPN feed fails.
+
+2026-12-20  Week 15 at LA Rams
+2026-12-27  Week 16 vs Jacksonville
+2027-01-03  Week 17 vs NY Giants
+# 2027-01-10  Week 18 at Washington (Sat 9 or Sun 10, date TBD)
