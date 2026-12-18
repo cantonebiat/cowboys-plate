@@ -3,7 +3,7 @@
 # Lines starting with # are ignored.
 # The plate only reads this file when the ESPN feed fails.
 
-2026-12-17  week 14 at ME
+2026-12-18  week 14 at ME
 2026-12-20  Week 15 at LA Rams
 2026-12-27  Week 16 vs Jacksonville
 2027-01-03  Week 17 vs NY Giants
